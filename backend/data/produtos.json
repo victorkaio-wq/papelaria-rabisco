@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nome": "Caderno universitário",
+    "preco": 25.9,
+    "categoria": "Cadernos",
+    "quantidadeEstoque": 30
+  },
+  {
+    "id": 2,
+    "nome": "Caneta esferográfica",
+    "preco": 2.5,
+    "categoria": "Escrita",
+    "quantidadeEstoque": 120
+  },
+  {
+    "id": 3,
+    "nome": "Lápis HB",
+    "preco": 1.8,
+    "categoria": "Escrita",
+    "quantidadeEstoque": 85
+  },
+  {
+    "id": 4,
+    "nome": "Borracha branca",
+    "preco": 2.2,
+    "categoria": "Acessórios",
+    "quantidadeEstoque": 3
+  },
+  {
+    "id": 5,
+    "nome": "Mochila escolar",
+    "preco": 129.9,
+    "categoria": "Mochilas",
+    "quantidadeEstoque": 4
+  }
+]

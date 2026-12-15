@@ -1,0 +1,14 @@
+# dependências (quem baixar o projeto roda npm install)
+node_modules/
+
+# logs e arquivos de sistema
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+
+# configuracoes e dados locais
+.env
+.env.*
+!.env.example
+backend/data/usuarios.json

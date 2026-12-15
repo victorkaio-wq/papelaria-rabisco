@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Entrar | Papelaria Rabisco</title>
+    <meta name="description" content="Entre na sua conta da Papelaria Rabisco.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Young+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="login">
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="fundo-menu" id="fundoMenu"></div>
+        <div class="cabecalho-interno">
+            <a class="marca" href="index.html" aria-label="Papelaria Rabisco, página inicial">
+                <svg class="marca-icone" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                        <rect width="40" height="40" rx="10" fill="#1E2A44"/>
+                        <g transform="rotate(45 20 20)">
+                            <rect x="16.5" y="5" width="7" height="22" rx="1" fill="#FFE27A"/>
+                            <rect x="16.5" y="5" width="7" height="4.5" rx="1" fill="#C8441C"/>
+                            <polygon points="16.5,27 23.5,27 20,34.5" fill="#F5DDB8"/>
+                            <polygon points="18.7,31.4 21.3,31.4 20,34.5" fill="#C8441C"/>
+                        </g>
+                        <path d="M6 34.5q3-3.2 6 0t6 0" fill="none" stroke="#FFE27A" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                <span>Papelaria Rabisco</span>
+            </a>
+            <button class="botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <ul class="menu-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="estoque.html">Estoque</a></li>
+                        <li><a href="gerenciar.html">Gerenciar</a></li>
+                </ul>
+                <div class="conta" id="conta"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pagina-auth" id="conteudo">
+        <div class="cartao-auth">
+            <h1>Entrar</h1>
+            <p>Use o e-mail e a senha que você cadastrou.</p>
+
+            <form id="formLogin">
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" autocomplete="username" required>
+                </div>
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" data-senha autocomplete="current-password" required>
+                </div>
+                <label class="opcao">
+                    <input type="checkbox" id="mostrarSenha">
+                    Mostrar a senha
+                </label>
+                <button class="botao" type="submit">Entrar</button>
+            </form>
+
+            <p class="auth-rodape">Ainda não tem conta? <a href="cadastro.html">Criar conta</a></p>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-interno">
+            <div>
+                <p class="rodape-nome">Papelaria Rabisco</p>
+                <p>Atividade final de Desenvolvimento Web</p>
+                <p>Integrantes: Kaio Victor do Nascimento Costa, Thaissa Ketlyn Costa Linhares, Nicolas de Souza Gomes Araújo e Thomás Henrique Cabral da Silveira</p>
+            </div>
+            <ul class="rodape-links">
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="estoque.html">Estoque</a></li>
+                <li><a href="gerenciar.html">Gerenciar</a></li>
+                <li><a href="login.html">Entrar</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <div class="mensagem mensagem-sucesso" id="mensagem" role="status" aria-live="polite" hidden>
+        <span id="mensagemTexto"></span>
+        <button class="mensagem-fechar" id="mensagemFechar" type="button" aria-label="Fechar aviso">&times;</button>
+    </div>
+
+    <script src="js/script.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/usuarios.js" defer></script>
+</body>
+</html>

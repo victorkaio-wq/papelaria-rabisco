@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gerenciar produtos | Papelaria Rabisco</title>
+    <meta name="description" content="Cadastro, edição e exclusão de produtos da papelaria.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Young+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="gerenciar">
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="fundo-menu" id="fundoMenu"></div>
+        <div class="cabecalho-interno">
+            <a class="marca" href="index.html" aria-label="Papelaria Rabisco, página inicial">
+                <svg class="marca-icone" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                        <rect width="40" height="40" rx="10" fill="#1E2A44"/>
+                        <g transform="rotate(45 20 20)">
+                            <rect x="16.5" y="5" width="7" height="22" rx="1" fill="#FFE27A"/>
+                            <rect x="16.5" y="5" width="7" height="4.5" rx="1" fill="#C8441C"/>
+                            <polygon points="16.5,27 23.5,27 20,34.5" fill="#F5DDB8"/>
+                            <polygon points="18.7,31.4 21.3,31.4 20,34.5" fill="#C8441C"/>
+                        </g>
+                        <path d="M6 34.5q3-3.2 6 0t6 0" fill="none" stroke="#FFE27A" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                <span>Papelaria Rabisco</span>
+            </a>
+            <button class="botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <ul class="menu-links">
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="estoque.html">Estoque</a></li>
+                        <li><a href="gerenciar.html" aria-current="page">Gerenciar</a></li>
+                </ul>
+                <div class="conta" id="conta"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pagina" id="conteudo">
+        <div class="pagina-topo">
+            <h1>Gerenciar produtos</h1>
+            <p>Cadastre, edite e exclua produtos. O que você fizer aqui muda a lista da loja.</p>
+        </div>
+
+        <div class="gerenciar">
+            <section class="painel-form" id="painelForm" aria-labelledby="tituloForm">
+                <h2 id="tituloForm">Novo produto</h2>
+                <form id="formProduto">
+                    <input type="hidden" id="id">
+
+                    <div class="campo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" maxlength="80" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="categoria">Categoria</label>
+                        <input type="text" id="categoria" list="sugestoesCategoria" maxlength="40" required>
+                        <datalist id="sugestoesCategoria"></datalist>
+                    </div>
+
+                    <div class="campo-duplo">
+                        <div class="campo">
+                            <label for="preco">Preço (R$)</label>
+                            <input type="number" id="preco" min="0.01" step="0.01" inputmode="decimal" required>
+                        </div>
+                        <div class="campo">
+                            <label for="quantidadeEstoque">Estoque</label>
+                            <input type="number" id="quantidadeEstoque" min="0" step="1" inputmode="numeric" required>
+                        </div>
+                    </div>
+
+                    <div class="form-botoes">
+                        <button class="botao" type="submit" id="botaoSalvar">Cadastrar produto</button>
+                        <button class="botao botao-secundario" type="button" id="botaoCancelar" hidden>Cancelar edição</button>
+                    </div>
+                </form>
+            </section>
+
+            <section class="painel-tabela" aria-labelledby="tituloTabela">
+                <h2 id="tituloTabela">Produtos cadastrados <span class="contador" id="contadorTabela"></span></h2>
+                <div class="tabela-rolagem">
+                    <table class="tabela">
+                        <thead>
+                            <tr>
+                                <th scope="col">ID</th>
+                                <th scope="col">Nome</th>
+                                <th scope="col">Categoria</th>
+                                <th scope="col" class="num">Preço</th>
+                                <th scope="col" class="num">Estoque</th>
+                                <th scope="col"><span class="sr-so">Ações</span></th>
+                            </tr>
+                        </thead>
+                        <tbody id="corpoTabela">
+                            <tr><td colspan="6">Carregando os produtos...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-interno">
+            <div>
+                <p class="rodape-nome">Papelaria Rabisco</p>
+                <p>Atividade final de Desenvolvimento Web</p>
+                <p>Integrantes: Kaio Victor do Nascimento Costa, Thaissa Ketlyn Costa Linhares, Nicolas de Souza Gomes Araújo e Thomás Henrique Cabral da Silveira</p>
+            </div>
+            <ul class="rodape-links">
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="estoque.html">Estoque</a></li>
+                <li><a href="gerenciar.html">Gerenciar</a></li>
+                <li><a href="login.html">Entrar</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <div class="mensagem mensagem-sucesso" id="mensagem" role="status" aria-live="polite" hidden>
+        <span id="mensagemTexto"></span>
+        <button class="mensagem-fechar" id="mensagemFechar" type="button" aria-label="Fechar aviso">&times;</button>
+    </div>
+
+    <script src="js/script.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/produtos.js" defer></script>
+</body>
+</html>

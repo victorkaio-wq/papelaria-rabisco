@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Início | Papelaria Rabisco</title>
+    <meta name="description" content="Papelaria Rabisco: catálogo de material escolar e controle de estoque.">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Young+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-pagina="inicio">
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="cabecalho">
+        <div class="fundo-menu" id="fundoMenu"></div>
+        <div class="cabecalho-interno">
+            <a class="marca" href="index.html" aria-label="Papelaria Rabisco, página inicial">
+                <svg class="marca-icone" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+                        <rect width="40" height="40" rx="10" fill="#1E2A44"/>
+                        <g transform="rotate(45 20 20)">
+                            <rect x="16.5" y="5" width="7" height="22" rx="1" fill="#FFE27A"/>
+                            <rect x="16.5" y="5" width="7" height="4.5" rx="1" fill="#C8441C"/>
+                            <polygon points="16.5,27 23.5,27 20,34.5" fill="#F5DDB8"/>
+                            <polygon points="18.7,31.4 21.3,31.4 20,34.5" fill="#C8441C"/>
+                        </g>
+                        <path d="M6 34.5q3-3.2 6 0t6 0" fill="none" stroke="#FFE27A" stroke-width="1.8" stroke-linecap="round"/>
+                    </svg>
+                <span>Papelaria Rabisco</span>
+            </a>
+            <button class="botao-menu" id="botaoMenu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="menu" id="menu" aria-label="Menu principal">
+                <ul class="menu-links">
+                        <li><a href="index.html" aria-current="page">Início</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="estoque.html">Estoque</a></li>
+                        <li><a href="gerenciar.html">Gerenciar</a></li>
+                </ul>
+                <div class="conta" id="conta"></div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero">
+            <div>
+                <h1>Cadernos, canetas e tudo o que cabe na mochila.</h1>
+                <p class="hero-descricao">A Rabisco vende material escolar e de escritório. Neste sistema você vê os produtos, cadastra itens novos e acompanha o que está acabando.</p>
+                <div class="hero-botoes">
+                    <a class="botao" href="produtos.html">Ver o catálogo</a>
+                    <a class="botao botao-secundario" href="estoque.html">Controlar o estoque</a>
+                </div>
+            </div>
+
+            <aside class="caderno" aria-labelledby="tituloResumo">
+                <h2 class="caderno-titulo" id="tituloResumo">Estoque agora</h2>
+                <dl class="caderno-linhas">
+                    <div><dt>Produtos cadastrados</dt><dd id="numProdutos">-</dd></div>
+                    <div><dt>Unidades no estoque</dt><dd id="numUnidades">-</dd></div>
+                    <div><dt>Para repor</dt><dd id="numRepor">-</dd></div>
+                </dl>
+                <p class="caderno-nota">Atualizado sempre que a página abre.</p>
+            </aside>
+        </section>
+
+        <section class="secao" aria-labelledby="tituloDestaques">
+            <div class="secao-cabecalho">
+                <h2 id="tituloDestaques">Chegou agora</h2>
+                <a href="produtos.html">Ver todos os produtos</a>
+            </div>
+            <div class="grade-produtos" id="destaques">
+                <p class="vazio">Carregando os produtos...</p>
+            </div>
+        </section>
+
+        <section class="secao" aria-labelledby="tituloCategorias">
+            <div class="secao-cabecalho">
+                <h2 id="tituloCategorias">Por categoria</h2>
+            </div>
+            <ul class="categorias" id="listaCategorias"></ul>
+        </section>
+
+        <section class="secao" aria-labelledby="tituloAtalhos">
+            <div class="secao-cabecalho">
+                <h2 id="tituloAtalhos">O que dá para fazer aqui</h2>
+            </div>
+            <div class="atalhos">
+                <a class="atalho atalho-destaque" href="gerenciar.html">
+                    <h3>Gerenciar produtos</h3>
+                    <p>Cadastre um produto novo, corrija preço ou quantidade e exclua o que saiu de linha. Para entrar nessa página é preciso ter uma conta.</p>
+                </a>
+                <a class="atalho" href="produtos.html">
+                    <h3>Catálogo</h3>
+                    <p>Procure pelo nome ou filtre por categoria.</p>
+                </a>
+                <a class="atalho" href="estoque.html">
+                    <h3>Controle de estoque</h3>
+                    <p>Veja quantas unidades sobraram de cada item. O que está acabando aparece destacado.</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-interno">
+            <div>
+                <p class="rodape-nome">Papelaria Rabisco</p>
+                <p>Atividade final de Desenvolvimento Web</p>
+                <p>Integrantes: Kaio Victor do Nascimento Costa, Thaissa Ketlyn Costa Linhares, Nicolas de Souza Gomes Araújo e Thomás Henrique Cabral da Silveira</p>
+            </div>
+            <ul class="rodape-links">
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="estoque.html">Estoque</a></li>
+                <li><a href="gerenciar.html">Gerenciar</a></li>
+                <li><a href="login.html">Entrar</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <div class="mensagem mensagem-sucesso" id="mensagem" role="status" aria-live="polite" hidden>
+        <span id="mensagemTexto"></span>
+        <button class="mensagem-fechar" id="mensagemFechar" type="button" aria-label="Fechar aviso">&times;</button>
+    </div>
+
+    <script src="js/script.js" defer></script>
+    <script src="js/api.js" defer></script>
+    <script src="js/produtos.js" defer></script>
+</body>
+</html>
