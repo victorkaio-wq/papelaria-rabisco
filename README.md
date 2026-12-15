@@ -100,9 +100,7 @@ Evite abrir o `index.html` com duplo clique. Em alguns navegadores o login se pe
 
 ### Conta de teste
 
-O projeto já vem com um usuário no `usuarios.json`: e-mail `kaio@papelaria.com` e senha
-`SenhaExemplo123!`. A senha é de teste e não é usada em nenhum outro lugar.
-
+O arquivo `usuarios.json` é criado automaticamente pelo back-end na primeira inicialização e começa vazio. Para utilizar o sistema, cadastre um usuário pela tela de cadastro ou pela rota `POST /usuarios`.
 ## Rotas
 
 Todas as rotas passam antes pelos middlewares globais: log (com o nome do projeto e do integrante),
